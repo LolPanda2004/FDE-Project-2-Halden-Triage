@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+mlflow
+matplotlib
+jupyter
+python-dotenv
+google-genai
+groq
+openai
+tabulate
+fastapi
+uvicorn

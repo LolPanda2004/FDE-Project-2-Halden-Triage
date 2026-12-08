@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+/* Colours. All text pairs are >= 4.5:1, bars/borders >= 3:1, in both themes. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #f4f6f9;
+  --fg: #111827;
+  --muted: #4b5563;
+  --line: #6b7280; /* meaningful borders (3:1+) */
+  --hair: #d1d5db; /* decorative dividers only */
+  --accent: #1d4ed8;
+  --accent-fg: #ffffff;
+  --bar: #1d4ed8;
+  --bar-alt: #7c2d12;
+  --track: #e5e7eb;
+  --good: #166534;
+  --good-bg: #dcfce7;
+  --bad: #991b1b;
+  --bad-bg: #fee2e2;
+  --warn-bg: #fef3c7;
+  --warn-fg: #713f12;
+  --heat: #2563eb;
+  --focus: #1d4ed8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0b1220;
+    --surface: #131c2e;
+    --fg: #f3f4f6;
+    --muted: #cbd5e1;
+    --line: #94a3b8;
+    --hair: #334155;
+    --accent: #93c5fd;
+    --accent-fg: #0b1220;
+    --bar: #60a5fa;
+    --bar-alt: #fdba74;
+    --track: #273449;
+    --good: #86efac;
+    --good-bg: #14301f;
+    --bad: #fca5a5;
+    --bad-bg: #3b1414;
+    --warn-bg: #3a2c06;
+    --warn-fg: #fde68a;
+    --heat: #3b82f6;
+    --focus: #fbbf24;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --surface: #131c2e;
+  --fg: #f3f4f6;
+  --muted: #cbd5e1;
+  --line: #94a3b8;
+  --hair: #334155;
+  --accent: #93c5fd;
+  --accent-fg: #0b1220;
+  --bar: #60a5fa;
+  --bar-alt: #fdba74;
+  --track: #273449;
+  --good: #86efac;
+  --good-bg: #14301f;
+  --bad: #fca5a5;
+  --bad-bg: #3b1414;
+  --warn-bg: #3a2c06;
+  --warn-fg: #fde68a;
+  --heat: #3b82f6;
+  --focus: #fbbf24;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-hair: var(--hair);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-bar: var(--bar);
+  --color-bar-alt: var(--bar-alt);
+  --color-track: var(--track);
+  --color-good: var(--good);
+  --color-good-bg: var(--good-bg);
+  --color-bad: var(--bad);
+  --color-bad-bg: var(--bad-bg);
+  --color-warn-bg: var(--warn-bg);
+  --color-warn-fg: var(--warn-fg);
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+html {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Visible, high-contrast focus ring on everything. */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -100px;
+  z-index: 100;
+  background: var(--accent);
+  color: var(--accent-fg);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* Buttons share one look. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  min-width: 2.5rem;
+  padding: 0.4rem 0.9rem;
+  border: 2px solid var(--line);
+  border-radius: 0.4rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover {
+  border-color: var(--accent);
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+.btn[disabled] {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+.btn-small {
+  min-height: 1.75rem;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.875rem;
+  border-width: 1px;
+}
+
+select,
+input {
+  min-height: 2.5rem;
+  border: 2px solid var(--line);
+  border-radius: 0.4rem;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 0.3rem 0.5rem;
+  max-width: 100%;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 0.6rem;
+  padding: 1.25rem;
+}
+
+.data-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+.data-table caption {
+  text-align: left;
+  padding-bottom: 0.5rem;
+  color: var(--muted);
+}
+.data-table th,
+.data-table td {
+  border: 1px solid var(--hair);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+.data-table thead th {
+  background: var(--surface);
+}
+.data-table td.num,
+.data-table th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.prose-width {
+  max-width: 70ch;
+}
+
+details > summary {
+  cursor: pointer;
+  min-height: 1.5rem;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}

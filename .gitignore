@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
+.next/
+console/web/.env*.local
+*.log
