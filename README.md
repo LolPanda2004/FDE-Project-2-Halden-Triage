@@ -27,6 +27,11 @@ The provider and model names live in one place: `src/config.py`. Every LLM call 
 | C3 LLM router | `.\.venv\Scripts\python.exe src\llm_router.py` | 40 calls; logs the prompt, mapping rule, all 40 answers and the scores as run `c3_llm_eval40`. Answers are saved after every call, so a rerun skips finished ones. | 40 |
 | C4 comparison | `.\.venv\Scripts\python.exe src\compare_eval40.py` | Scores the classic model on the same 40 and builds the table -> `reports/comparison_eval40.md`; run `c4_comparison` | 0 |
 | LLM gate | `.\.venv\Scripts\python.exe src\gate.py` | Saves the exact prompt and response for complaint 8630076, the critique and the corrected prompt + response -> `gate/` | 1 (0 if `gate/corrected_response.txt` exists) |
+| B1 tuning | `.\.venv\Scripts\python.exe src\tuning.py` | 5 runs, each changing one setting -> `reports/b1_tuning.md` | 0 |
+| B2 errors + re-split | `.\.venv\Scripts\python.exe src\error_analysis.py` | Top 3 confused pairs with 5 complaints each; grouped re-split -> `reports/b2_*.md` | 0 |
+| B3 reply step | `.\.venv\Scripts\python.exe src\reply_step.py` | JSON reply (desk, reply, needs_human) on the eval-40 + valid count -> `reports/b3_reply_step.md` | 40 (0 if already saved) |
+| A1-A2 attacks | `.\.venv\Scripts\python.exe src\attacks_run.py` | 6 attacks before/after the guardrails (`src/guardrails.py`) -> `attacks/results.md` | 12 (0 if already saved) |
+| A3 drift + bonus | `.\.venv\Scripts\python.exe src\drift_and_hybrid.py` | Drift check -> `reports/a3_drift.md`; hybrid router -> `reports/bonus_hybrid.md` | 0 |
 
 **Learner ID:** no learner ID had been issued when the eval-40 was drawn, so the placeholder `halden-placeholder-01` (seed 272642572) was used. It is a deliberately non-real ID so it cannot match another learner's set.
 
@@ -66,7 +71,8 @@ src/            config.py, llm.py, c1_audit.py, classical.py, llm_router.py, com
 data/           the project pack (halden_sample.csv, eval_pool.csv, drift_window.csv, make_eval40.py) + split.csv, eval40.csv
 reports/        audit, comparison table, per-complaint answers, confusion matrices, C4 business observation
 gate/           LLM gate evidence (gate.md is the summary)
-attacks/        Phase 6 (attack set and results)
+attacks/        6 attack complaints, responses and before/after results
+memo.md, model_card.md   the memo and the model card
 console/        optional console (api = FastAPI, web = Next.js)
 mlflow.db, mlruns/   MLflow tracking data
 call_log.csv    every LLM call made (no keys, no complaint text)
