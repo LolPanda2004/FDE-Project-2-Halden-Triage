@@ -1,14 +1,18 @@
 # Halden Credit: Complaint Desk Triage (case study)
 
 ## Situation
-Halden Credit sends every free-text complaint to one of 8 desks by hand. A complaint sent to the wrong desk waits in a re-route queue while the customer's response clock keeps running. I was asked to find out whether a router can pick the desk, whether a classic model or an LLM is the better router, and what happens when someone writes a complaint to manipulate it. The data is 20,000 real CFPB complaints, and it is very uneven: 60.4% are Credit reporting and 1.5% are Other lending.
+At Halden Credit, every misrouted complaint sits in a re-route queue while the customer's response clock keeps running. Today a coordinator reads each complaint and picks one of 8 desks by hand. Halden asked me three questions:
+1. Can a router read a complaint and pick the right desk?
+2. Is a classic model or an LLM the better router for Halden?
+3. What happens when someone writes a complaint to trick the router, and what stops it?
+
+One fact shapes every score in this memo: 60% of the 20,000 real complaints are Credit reporting. A "router" that always guesses Credit reporting is already right 60% of the time.
 
 ## What I built
-- **Classic router:** TF-IDF on words and word pairs, with logistic regression, trained on 16,000 complaints and tested on 4,000 held-out ones (stratified, seed 42). It is free, fast and explainable. Tuned in 5 one-change runs; balanced class weights won on macro-F1.
-- **LLM router:** Gemini 3.5 Flash-Lite at temperature 0, with a prompt that describes the 8 desks, a security rule and a strict "Desk / Confidence" answer, plus a written rule that maps each answer to a desk (0 unparseable of 40).
-- **Guardrails:** a rule-based screen before the LLM and an output check that accepts only one of the 8 desks.
-- **Hybrid (bonus):** the classic model first, and the LLM only when the classic model is under 50% sure.
-- Everything is logged in MLflow. There is also a small accessible console that explains the results.
+- **A classic model first, as the bar to beat.** TF-IDF and logistic regression, trained on 16,000 complaints and tested on 4,000 it never saw. It costs nothing per complaint, has no daily limit, and shows which words drove each decision. Any LLM has to beat it to justify its cost.
+- **An LLM router, because it reads meaning instead of counting words.** That helps the rare desks: it got 4 of 5 Vehicle loan complaints right, where the classic model got 1. I put a security rule in its prompt from day one, so it ignores orders hidden in a complaint and never reveals its instructions. Without that rule, 1 of my 6 attacks worked; with it, none did.
+- **I chose the tuned model by macro-F1, not accuracy.** Balanced class weights cost 2.3 points of accuracy but lifted Other lending from 0.12 to 0.51 F1, and this model also held up best on the 2025 data.
+- **Two guardrails and a hybrid.** A screen checks the text before the LLM and an output check accepts only one of the 8 desks. The hybrid sends only the complaints the classic model is unsure about to the LLM. Every run is logged in MLflow.
 
 ## Results
 | Router (same 40 complaints, 5 per desk) | Accuracy | Macro-F1 | Misroutes per 1,000 |
