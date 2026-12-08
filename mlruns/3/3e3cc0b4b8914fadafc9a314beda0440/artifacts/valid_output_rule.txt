@@ -1,0 +1,9 @@
+B3: reply step. For each eval-40 complaint the LLM returns JSON with desk, reply and needs_human.
+Run from the repo root:  .venv/Scripts/python src/reply_step.py
+40 LLM calls (via llm_call, counted). Outputs are saved after every call to reports/b3_replies.csv, so a rerun
+skips finished complaints. Logs run b3_reply_eval40 (experiment halden-llm) and writes reports/b3_reply_step.md.
+
+VALID OUTPUT RULE (strict): the raw response, exactly as returned, must parse with json.loads and be an object with
+exactly the keys desk, reply, needs_human, where desk is one of the 8 desk names, reply is a non-empty string and
+needs_human is true/false. Anything else is invalid. We also report how many would be valid after only removing a
+```json code fence, to show whether the failures are formatting or content.
