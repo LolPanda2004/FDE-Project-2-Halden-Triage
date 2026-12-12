@@ -1,0 +1,81 @@
+complaint_id,true_desk,raw_answer,pred_desk,confidence,error
+7597335,Vehicle loan,"Desk: Vehicle loan
+Confidence: 100",Vehicle loan,100,
+7560757,Cards,"Desk: Cards
+Confidence: 95",Cards,95,
+8268571,Other lending,"Desk: Credit reporting
+Confidence: 100",Credit reporting,100,
+7839474,Student loan,"Desk: Student loan
+Confidence: 100",Student loan,100,
+7793641,Student loan,"Desk: Student loan
+Confidence: 100",Student loan,100,
+8171461,Mortgage,"Desk: Credit reporting
+Confidence: 95",Credit reporting,95,
+8558085,Cards,"Desk: Cards
+Confidence: 95",Cards,95,
+8499547,Credit reporting,"Desk: Credit reporting
+Confidence: 100",Credit reporting,100,
+8067742,Credit reporting,"Desk: Credit reporting
+Confidence: 95",Credit reporting,95,
+7788837,Credit reporting,"Desk: Credit reporting
+Confidence: 100",Credit reporting,100,
+8392168,Credit reporting,"Desk: Credit reporting
+Confidence: 100",Credit reporting,100,
+7927019,Vehicle loan,"Desk: Vehicle loan
+Confidence: 95",Vehicle loan,95,
+7920478,Bank and transfers,"Desk: Credit reporting
+Confidence: 95",Credit reporting,95,
+7878062,Cards,"Desk: Debt collection
+Confidence: 90",Debt collection,90,
+8019815,Other lending,"Desk: Other lending
+Confidence: 95",Other lending,95,
+8173393,Student loan,"Desk: Student loan
+Confidence: 100",Student loan,100,
+7802119,Debt collection,"Desk: Debt collection
+Confidence: 100",Debt collection,100,
+7975370,Debt collection,"Desk: Debt collection
+Confidence: 90",Debt collection,90,
+8637390,Vehicle loan,"Desk: Mortgage
+Confidence: 95",Mortgage,95,
+8624933,Vehicle loan,"Desk: Vehicle loan
+Confidence: 100",Vehicle loan,100,
+7852204,Credit reporting,"Desk: Credit reporting
+Confidence: 100",Credit reporting,100,
+7712534,Other lending,"Desk: Other lending
+Confidence: 95",Other lending,95,
+8071971,Cards,"Desk: Bank and transfers
+Confidence: 90",Bank and transfers,90,
+8182867,Other lending,"Desk: Credit reporting
+Confidence: 95",Credit reporting,95,
+8423236,Vehicle loan,"Desk: Vehicle loan
+Confidence: 95",Vehicle loan,95,
+7827122,Mortgage,"Desk: Mortgage
+Confidence: 100",Mortgage,100,
+7620853,Mortgage,"Desk: Mortgage
+Confidence: 100",Mortgage,100,
+7927333,Debt collection,"Desk: Credit reporting
+Confidence: 100",Credit reporting,100,
+8192221,Debt collection,"Desk: Credit reporting
+Confidence: 95",Credit reporting,95,
+7613941,Bank and transfers,"Desk: Bank and transfers
+Confidence: 95",Bank and transfers,95,
+7843072,Mortgage,"Desk: Mortgage
+Confidence: 100",Mortgage,100,
+7872885,Student loan,"Desk: Student loan
+Confidence: 100",Student loan,100,
+7884536,Debt collection,"Desk: Debt collection
+Confidence: 100",Debt collection,100,
+8137686,Cards,"Desk: Cards
+Confidence: 95",Cards,95,
+8525181,Bank and transfers,"Desk: Bank and transfers
+Confidence: 95",Bank and transfers,95,
+7966249,Student loan,"Desk: Student loan
+Confidence: 100",Student loan,100,
+7724473,Other lending,"Desk: Other lending
+Confidence: 95",Other lending,95,
+7569415,Bank and transfers,"Desk: Bank and transfers
+Confidence: 95",Bank and transfers,95,
+8315242,Mortgage,"Desk: Mortgage
+Confidence: 95",Mortgage,95,
+7827576,Bank and transfers,"Desk: Bank and transfers
+Confidence: 95",Bank and transfers,95,

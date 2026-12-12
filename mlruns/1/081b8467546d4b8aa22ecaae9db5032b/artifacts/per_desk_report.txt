@@ -1,0 +1,14 @@
+                    precision    recall  f1-score   support
+
+  Credit reporting      0.880     0.966     0.921      2417
+   Debt collection      0.807     0.603     0.690       438
+             Cards      0.767     0.742     0.754       360
+Bank and transfers      0.833     0.896     0.863       395
+          Mortgage      0.891     0.737     0.807       133
+      Student loan      0.950     0.780     0.857       123
+      Vehicle loan      0.879     0.387     0.537        75
+     Other lending      0.800     0.068     0.125        59
+
+          accuracy                          0.862      4000
+         macro avg      0.851     0.647     0.694      4000
+      weighted avg      0.859     0.862     0.850      4000
