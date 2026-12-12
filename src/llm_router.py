@@ -27,7 +27,9 @@ from llm import llm_call, calls_used
 from classical import TRACKING_URI, log_confusion
 
 ROOT = Path(__file__).resolve().parent.parent
+EVAL40_KEY = "devanandlathika@gmail.com"   # key given to make_eval40.py (seed 375707490)
 EVAL40 = ROOT / "data" / "eval40.csv"
+EVAL40_PLACEHOLDER = ROOT / "data" / "eval40_placeholder.csv"  # first draw, key halden-placeholder-01 (B3 only)
 ANSWERS = ROOT / "reports" / "llm_eval40_answers.csv"
 EXPERIMENT = "halden-llm"
 PROMPT_VERSION = "v1"
@@ -141,7 +143,7 @@ def log_run(answers):
     mlflow.set_tracking_uri(TRACKING_URI)
     mlflow.set_experiment(EXPERIMENT)
     with mlflow.start_run(run_name="c3_llm_eval40"):
-        mlflow.set_tags({"router": "llm", "eval_set": "eval-40", "learner_id": "halden-placeholder-01"})
+        mlflow.set_tags({"router": "llm", "eval_set": "eval-40", "eval40_key": EVAL40_KEY})
         mlflow.log_params({"provider": PROVIDER, "model": MODELS[PROVIDER], "temperature": TEMPERATURE,
                            "prompt_version": PROMPT_VERSION, "eval_rows": len(answers),
                            "calls_used_total_after": calls_used()})

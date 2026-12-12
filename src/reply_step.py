@@ -18,7 +18,7 @@ import mlflow
 from config import PROVIDER, MODELS, RPM_LIMITS, DESKS
 from llm import llm_call, calls_used
 from classical import TRACKING_URI
-from llm_router import EVAL40, EXPERIMENT, TEMPERATURE
+from llm_router import EVAL40_PLACEHOLDER as EVAL40, EXPERIMENT, TEMPERATURE  # B3 kept on the old set (call budget)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "reports" / "b3_replies.csv"

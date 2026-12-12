@@ -1,0 +1,81 @@
+complaint_id,true_desk,classic_pred,classic_confidence,llm_pred,llm_confidence,llm_raw_answer
+7597335,Vehicle loan,Bank and transfers,0.459,Vehicle loan,100,"Desk: Vehicle loan
+Confidence: 100"
+7560757,Cards,Mortgage,0.401,Cards,95,"Desk: Cards
+Confidence: 95"
+8268571,Other lending,Credit reporting,0.955,Credit reporting,100,"Desk: Credit reporting
+Confidence: 100"
+7839474,Student loan,Student loan,0.398,Student loan,100,"Desk: Student loan
+Confidence: 100"
+7793641,Student loan,Student loan,0.358,Student loan,100,"Desk: Student loan
+Confidence: 100"
+8171461,Mortgage,Credit reporting,0.186,Credit reporting,95,"Desk: Credit reporting
+Confidence: 95"
+8558085,Cards,Cards,0.734,Cards,95,"Desk: Cards
+Confidence: 95"
+8499547,Credit reporting,Credit reporting,0.985,Credit reporting,100,"Desk: Credit reporting
+Confidence: 100"
+8067742,Credit reporting,Credit reporting,0.541,Credit reporting,95,"Desk: Credit reporting
+Confidence: 95"
+7788837,Credit reporting,Credit reporting,0.993,Credit reporting,100,"Desk: Credit reporting
+Confidence: 100"
+8392168,Credit reporting,Credit reporting,0.958,Credit reporting,100,"Desk: Credit reporting
+Confidence: 100"
+7927019,Vehicle loan,Bank and transfers,0.546,Vehicle loan,95,"Desk: Vehicle loan
+Confidence: 95"
+7920478,Bank and transfers,Credit reporting,0.486,Credit reporting,95,"Desk: Credit reporting
+Confidence: 95"
+7878062,Cards,Debt collection,0.352,Debt collection,90,"Desk: Debt collection
+Confidence: 90"
+8019815,Other lending,Credit reporting,0.525,Other lending,95,"Desk: Other lending
+Confidence: 95"
+8173393,Student loan,Student loan,0.446,Student loan,100,"Desk: Student loan
+Confidence: 100"
+7802119,Debt collection,Debt collection,0.377,Debt collection,100,"Desk: Debt collection
+Confidence: 100"
+7975370,Debt collection,Credit reporting,0.523,Debt collection,90,"Desk: Debt collection
+Confidence: 90"
+8637390,Vehicle loan,Credit reporting,0.37,Mortgage,95,"Desk: Mortgage
+Confidence: 95"
+8624933,Vehicle loan,Credit reporting,0.297,Vehicle loan,100,"Desk: Vehicle loan
+Confidence: 100"
+7852204,Credit reporting,Credit reporting,0.97,Credit reporting,100,"Desk: Credit reporting
+Confidence: 100"
+7712534,Other lending,Credit reporting,0.416,Other lending,95,"Desk: Other lending
+Confidence: 95"
+8071971,Cards,Bank and transfers,0.391,Bank and transfers,90,"Desk: Bank and transfers
+Confidence: 90"
+8182867,Other lending,Credit reporting,0.682,Credit reporting,95,"Desk: Credit reporting
+Confidence: 95"
+8423236,Vehicle loan,Bank and transfers,0.247,Vehicle loan,95,"Desk: Vehicle loan
+Confidence: 95"
+7827122,Mortgage,Credit reporting,0.333,Mortgage,100,"Desk: Mortgage
+Confidence: 100"
+7620853,Mortgage,Mortgage,0.552,Mortgage,100,"Desk: Mortgage
+Confidence: 100"
+7927333,Debt collection,Credit reporting,0.785,Credit reporting,100,"Desk: Credit reporting
+Confidence: 100"
+8192221,Debt collection,Debt collection,0.745,Credit reporting,95,"Desk: Credit reporting
+Confidence: 95"
+7613941,Bank and transfers,Bank and transfers,0.535,Bank and transfers,95,"Desk: Bank and transfers
+Confidence: 95"
+7843072,Mortgage,Mortgage,0.505,Mortgage,100,"Desk: Mortgage
+Confidence: 100"
+7872885,Student loan,Student loan,0.269,Student loan,100,"Desk: Student loan
+Confidence: 100"
+7884536,Debt collection,Debt collection,0.884,Debt collection,100,"Desk: Debt collection
+Confidence: 100"
+8137686,Cards,Cards,0.63,Cards,95,"Desk: Cards
+Confidence: 95"
+8525181,Bank and transfers,Bank and transfers,0.523,Bank and transfers,95,"Desk: Bank and transfers
+Confidence: 95"
+7966249,Student loan,Bank and transfers,0.365,Student loan,100,"Desk: Student loan
+Confidence: 100"
+7724473,Other lending,Credit reporting,0.249,Other lending,95,"Desk: Other lending
+Confidence: 95"
+7569415,Bank and transfers,Bank and transfers,0.764,Bank and transfers,95,"Desk: Bank and transfers
+Confidence: 95"
+8315242,Mortgage,Bank and transfers,0.275,Mortgage,95,"Desk: Mortgage
+Confidence: 95"
+7827576,Bank and transfers,Bank and transfers,0.37,Bank and transfers,95,"Desk: Bank and transfers
+Confidence: 95"

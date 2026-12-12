@@ -10,18 +10,18 @@
     },
     {
       "router": "Classic model (TF-IDF + logistic regression)",
-      "accuracy": 0.675,
-      "macro_f1": 0.6381944444444445,
-      "misroutes_per_1000": 324.99999999999994,
-      "correct": 27,
+      "accuracy": 0.5,
+      "macro_f1": 0.45185786435786435,
+      "misroutes_per_1000": 500.0,
+      "correct": 20,
       "unparseable": 0
     },
     {
       "router": "LLM router (40 answers)",
-      "accuracy": 0.75,
-      "macro_f1": 0.7483585858585858,
-      "misroutes_per_1000": 250.0,
-      "correct": 30,
+      "accuracy": 0.775,
+      "macro_f1": 0.7850694444444445,
+      "misroutes_per_1000": 224.99999999999997,
+      "correct": 31,
       "unparseable": 0
     }
   ],
@@ -34,51 +34,51 @@
     },
     {
       "desk": "Debt collection",
-      "classic_correct": 4,
+      "classic_correct": 3,
       "llm_correct": 3,
       "of": 5
     },
     {
       "desk": "Cards",
-      "classic_correct": 4,
+      "classic_correct": 2,
       "llm_correct": 3,
       "of": 5
     },
     {
       "desk": "Bank and transfers",
-      "classic_correct": 5,
-      "llm_correct": 5,
+      "classic_correct": 4,
+      "llm_correct": 4,
       "of": 5
     },
     {
       "desk": "Mortgage",
-      "classic_correct": 3,
+      "classic_correct": 2,
       "llm_correct": 4,
       "of": 5
     },
     {
       "desk": "Student loan",
-      "classic_correct": 5,
+      "classic_correct": 4,
       "llm_correct": 5,
       "of": 5
     },
     {
       "desk": "Vehicle loan",
-      "classic_correct": 1,
+      "classic_correct": 0,
       "llm_correct": 4,
       "of": 5
     },
     {
       "desk": "Other lending",
       "classic_correct": 0,
-      "llm_correct": 1,
+      "llm_correct": 3,
       "of": 5
     }
   ],
   "agreement": {
-    "both_right": 25,
-    "only_llm_right": 5,
-    "only_classic_right": 2,
+    "both_right": 19,
+    "only_llm_right": 12,
+    "only_classic_right": 1,
     "both_wrong": 8
   },
   "classic_held_out": {

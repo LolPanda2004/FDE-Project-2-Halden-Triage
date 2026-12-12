@@ -20,5 +20,5 @@ Confidence: <a whole number from 0 to 100: how sure you are that this desk is ri
 
 Complaint:
 <<<
-Lendmark financial services is reporting late payments to an account that is closed. Per US Code 15 C 1681 B, states that any negative information must be approved by me in witting, i didn't give any permission to do so
+When looking at a payoff letter, it has the wrong Borrower name and address on a loan I have and have made 35 of the 36 payments on. I have asked for the incorrect borrower and address to be removed. I am worried the title will not be sent to me, and BMO has not been able to convince me that the issue was corrected.
 >>>

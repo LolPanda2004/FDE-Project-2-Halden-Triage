@@ -13,7 +13,7 @@ from sklearn.metrics import f1_score
 
 from config import DESKS
 from classical import BASE_PARAMS, TRACKING_URI, load_split, build, log_confusion
-from llm_router import ANSWERS, EVAL40, UNPARSEABLE, score
+from llm_router import ANSWERS, EVAL40, EVAL40_KEY, UNPARSEABLE, score
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_MD = ROOT / "reports" / "comparison_eval40.md"
@@ -91,7 +91,7 @@ def main():
     mlflow.set_tracking_uri(TRACKING_URI)
     mlflow.set_experiment("halden-comparison")
     with mlflow.start_run(run_name="c4_comparison"):
-        mlflow.set_tags({"eval_set": "eval-40", "learner_id": "halden-placeholder-01"})
+        mlflow.set_tags({"eval_set": "eval-40", "eval40_key": EVAL40_KEY})
         mlflow.log_params({f"classic_{k}": str(v) for k, v in BASE_PARAMS.items()})
         for key, t in zip(("baseline", "classic", "llm"), table):
             mlflow.log_metrics({f"{key}_accuracy": t["accuracy"], f"{key}_macro_f1": t["macro_f1"],

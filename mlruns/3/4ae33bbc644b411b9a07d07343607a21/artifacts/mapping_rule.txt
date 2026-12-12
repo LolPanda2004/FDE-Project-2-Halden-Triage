@@ -1,0 +1,15 @@
+C3: LLM router on the eval-40, tracked in MLflow.
+Run from the repo root:  .venv/Scripts/python src/llm_router.py
+Every LLM call goes through llm_call() (counted in call_log.csv, hard cap 150).
+Answers are saved after each call to reports/llm_eval40_answers.csv, so a crash never
+re-spends calls: rerunning skips complaints that already have an answer.
+
+MAPPING RULE (LLM answer -> one of the 8 desks), applied by parse_answer():
+  1. If the answer has a line "Desk: <x>", take <x>; otherwise take the whole answer.
+  2. Clean it: trim spaces, remove quotes, ** and trailing punctuation, lower-case.
+  3. If it exactly equals a desk name (lower-case), that is the desk.
+  4. Otherwise, if exactly ONE desk name appears anywhere in the cleaned text, that is the desk.
+  5. Otherwise (no desk, or two or more desks named, or an empty/blocked reply) -> UNPARSEABLE.
+     UNPARSEABLE counts as a wrong answer and is reported as unparseable_count.
+  Confidence: the number after "Confidence:" (0-100), or blank if missing. It is the
+  model's own estimate, not a measured accuracy, so it is logged but never used to score.
